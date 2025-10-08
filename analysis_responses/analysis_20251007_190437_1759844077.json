@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-10-07T19:04:37.564464",
+  "input": {
+    "code": "diff --git a/database/queries.sql b/database/queries.sql\nindex 1234567..abcdefg 100644\n--- a/database/queries.sql\n+++ b/database/queries.sql\n@@ -5,10 +5,12 @@\n -- Get user orders with product details\n-SELECT u.name, o.order_date, p.product_name, oi.quantity\n+SELECT u.name, o.order_date, p.product_name, oi.quantity, p.category\n FROM users u\n-JOIN orders o ON u.id = o.user_id\n-JOIN order_items oi ON o.id = oi.order_id\n-JOIN products p ON oi.product_id = p.id\n-ORDER BY o.order_date DESC;\n+  INNER JOIN orders o ON u.id = o.user_id\n+  INNER JOIN order_items oi ON o.id = oi.order_id\n+  INNER JOIN products p ON oi.product_id = p.id\n+WHERE o.order_date >= DATE_SUB(NOW(), INTERVAL 30 DAY)\n+  AND u.status = 'active'\n+ORDER BY o.order_date DESC\n+LIMIT 100;",
+    "length": 755,
+    "lines": 20
+  },
+  "processing_time_ms": 5018,
+  "response": {
+    "overall_score": 7,
+    "summary": "Analysis completed (raw format)",
+    "detailed_feedback": "```json\n{\n    \"overall_score\": 8,\n    \"summary\": \"The SQL query retrieves user order details, product information, and incorporates filtering and ordering for improved performance and relevance. The addition of filters and LIMIT clause is a definite improvement.\",\n    \"positive_aspects\": [\n        \"Added filtering by date (last 30 days) to limit the data returned.\",\n        \"Included user status filter ('active') to retrieve only relevant data.\",\n        \"Implemented a LIMIT clause to prevent potentially excessive data retrieval.\",\n        \"Explicitly using INNER JOINs improves readability.\"\n    ],\n    \"areas_for_improvement\": [\n        \"Consider adding indexes to the `order_date` column in the `orders` table, the `user_id` column in the `orders` table, the `product_id` column in the `order_items` table, the `id` columns in the `users`, `orders`, `products`, and `order_items` tables, and the `status` column in the `users` table for performance.\",\n        \"Investigate potential data type issues.  Ensure `order_date` is a date/datetime type and `status` is appropriately defined.\",\n        \"Consider adding comments explaining the purpose of the filters and the LIMIT.\",\n         \"The query could benefit from being parameterized, though this is typically handled by the application layer.\"\n    ],\n    \"detailed_feedback\": \"The updated query demonstrates improved performance and relevance compared to the original. The filtering by date and user status significantly reduces the amount of data processed, and the `LIMIT` clause prevents excessive data retrieval. The use of `INNER JOIN` makes the query more readable. The added `p.category` is a sensible addition. However, performance can be further enhanced with appropriate indexing.  It is important to ensure data types are correct to avoid unexpected behavior or errors. The lack of comments can hinder future maintainability.\",\n    \"recommendations\": [\n        \"Create indexes on `orders.order_date`, `orders.user_id`, `order_items.product_id`, `users.status` and primary key columns in each table to optimize query performance.\",\n        \"Add comments to explain the purpose of each filter and the `LIMIT` clause.\",\n        \"Verify data types of `order_date` and `status` columns and correct if necessary.\",\n         \"Consider adding error handling and/or logging in the application layer when executing this query, for example, to catch potential exceptions and log relevant information.\"\n    ]\n}\n```",
+    "positive_aspects": [
+      "Code analysis performed"
+    ],
+    "areas_for_improvement": [
+      "Response formatting"
+    ],
+    "recommendations": [
+      "Review the detailed feedback below"
+    ],
+    "processing_time_ms": 5018,
+    "analysis_timestamp": "2025-10-07T19:04:37.564464",
+    "input_length": 755
+  },
+  "metadata": {
+    "model": "gemini-2.0-flash-exp",
+    "api_version": "1.0",
+    "saved_by": "AI Code Review Assistant"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-10-07T19:10:52.771053",
+  "input": {
+    "code": "diff --git a/database/queries.sql b/database/queries.sql\nindex 1234567..abcdefg 100644\n--- a/database/queries.sql\n+++ b/database/queries.sql\n@@ -5,10 +5,12 @@\n -- Get user orders with product details\n-SELECT u.name, o.order_date, p.product_name, oi.quantity\n+SELECT u.name, o.order_date, p.product_name, oi.quantity, p.category\n FROM users u\n-JOIN orders o ON u.id = o.user_id\n-JOIN order_items oi ON o.id = oi.order_id\n-JOIN products p ON oi.product_id = p.id\n-ORDER BY o.order_date DESC;\n+  INNER JOIN orders o ON u.id = o.user_id\n+  INNER JOIN order_items oi ON o.id = oi.order_id\n+  INNER JOIN products p ON oi.product_id = p.id\n+WHERE o.order_date >= DATE_SUB(NOW(), INTERVAL 30 DAY)\n+  AND u.status = 'active'\n+ORDER BY o.order_date DESC\n+LIMIT 100;",
+    "length": 755,
+    "lines": 20
+  },
+  "processing_time_ms": 5747,
+  "response": {
+    "overall_score": 7,
+    "summary": "Analysis completed (raw format)",
+    "detailed_feedback": "```json\n{\n    \"overall_score\": 8,\n    \"summary\": \"The SQL query is generally well-structured and retrieves relevant information. The addition of filtering and limiting significantly improves performance and data relevance. However, there's room for improvement in terms of index usage and potential further query optimization.\",\n    \"positive_aspects\": [\n        \"Clear and readable SQL code.\",\n        \"The query filters orders from the last 30 days, improving performance and relevance.\",\n        \"It filters for active users only.\",\n        \"The query includes a LIMIT clause, preventing potential performance issues with large datasets.\",\n        \"Uses explicit `INNER JOIN` which improves readability.\"\n    ],\n    \"areas_for_improvement\": [\n        \"Missing index considerations for frequently used columns.\",\n        \"The use of `NOW()` might hinder query caching if not handled carefully.\",\n        \"Potential for further filtering based on business needs.\",\n        \"Consider using prepared statements for the SQL queries for enhanced security in production environments.\"\n    ],\n    \"detailed_feedback\": \"The query efficiently retrieves user order information along with product details. The changes add crucial filters for order date and user status, which are essential for performance and data relevance. Limiting the results to 100 records also prevents potential performance bottlenecks with large order volumes. The use of `INNER JOIN` is good practice. However, performance could be further optimized by ensuring appropriate indexes are in place on the `user_id` column in the `orders` table, `order_id` in `order_items`, and `product_id` in the `products` table. The query implicitly assumes the existence of a `status` column in the `users` table, and its datatype and possible values should be clearly documented. Additionally, the `NOW()` function may prevent query caching. Consider alternative approaches, such as passing the date as a parameter to ensure cacheability when integrating with an application layer.\",\n    \"recommendations\": [\n        \"Add indexes to `orders.user_id`, `order_items.order_id`, and `products.product_id` to improve join performance.\",\n        \"Consider using a parameterized query to pass the date instead of `NOW()` to improve query caching and prevent SQL injection vulnerabilities.\",\n        \"Review the data types and allowed values of the `users.status` column to ensure data integrity.\",\n        \"Explore further query optimization techniques, such as query profiling, if performance is still a concern after adding indexes.\",\n        \"Implement proper error handling and logging when executing this query in a production environment.\"\n    ]\n}\n```",
+    "positive_aspects": [
+      "Code analysis performed"
+    ],
+    "areas_for_improvement": [
+      "Response formatting"
+    ],
+    "recommendations": [
+      "Review the detailed feedback below"
+    ],
+    "processing_time_ms": 5747,
+    "analysis_timestamp": "2025-10-07T19:10:52.771053",
+    "input_length": 755
+  },
+  "metadata": {
+    "model": "gemini-2.0-flash-exp",
+    "api_version": "1.0",
+    "saved_by": "AI Code Review Assistant"
+  }
+}

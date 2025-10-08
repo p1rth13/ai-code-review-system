@@ -1,0 +1,139 @@
+2025-10-07 16:29:13 - __main__ - INFO - Starting automated code review system...
+2025-10-07 16:29:13 - __main__ - INFO - Initializing clients...
+2025-10-07 16:29:13 - gerrit_client - INFO - Initialized Gerrit client for http://your-gerrit-server.com:8080
+2025-10-07 16:29:13 - __main__ - INFO - Gerrit client initialized
+2025-10-07 16:29:13 - llm_client - INFO - Initialized Gemini client with model gemini-1.5-flash
+2025-10-07 16:29:13 - __main__ - INFO - Gemini client initialized
+2025-10-07 16:29:14 - llm_client - ERROR - Gemini connection test failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-07 16:29:14 - __main__ - ERROR - Gemini connection test failed
+2025-10-07 16:29:14 - __main__ - ERROR - Failed to initialize clients, exiting
+2025-10-07 16:33:26 - __main__ - INFO - Starting automated code review system...
+2025-10-07 16:33:26 - __main__ - INFO - Initializing clients...
+2025-10-07 16:33:26 - gerrit_client - INFO - Initialized Gerrit client for http://your-gerrit-server.com:8080
+2025-10-07 16:33:26 - __main__ - INFO - Gerrit client initialized
+2025-10-07 16:33:26 - llm_client - INFO - Initialized Gemini client with model gemini-1.5-flash-latest
+2025-10-07 16:33:26 - __main__ - INFO - Gemini client initialized
+2025-10-07 16:33:26 - llm_client - ERROR - Gemini connection test failed: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-07 16:33:26 - __main__ - ERROR - Gemini connection test failed
+2025-10-07 16:33:26 - __main__ - ERROR - Failed to initialize clients, exiting
+2025-10-07 16:34:32 - __main__ - INFO - Starting automated code review system...
+2025-10-07 16:34:32 - __main__ - INFO - Initializing clients...
+2025-10-07 16:34:32 - gerrit_client - INFO - Initialized Gerrit client for http://your-gerrit-server.com:8080
+2025-10-07 16:34:32 - __main__ - INFO - Gerrit client initialized
+2025-10-07 16:34:32 - llm_client - INFO - Initialized Gemini client with model gemini-1.5-flash
+2025-10-07 16:34:32 - __main__ - INFO - Gemini client initialized
+2025-10-07 16:34:33 - llm_client - ERROR - Gemini connection test failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-07 16:34:33 - __main__ - ERROR - Gemini connection test failed
+2025-10-07 16:34:33 - __main__ - ERROR - Failed to initialize clients, exiting
+2025-10-07 16:35:38 - __main__ - INFO - Starting automated code review system...
+2025-10-07 16:35:38 - __main__ - INFO - Initializing clients...
+2025-10-07 16:35:38 - gerrit_client - INFO - Initialized Gerrit client for http://your-gerrit-server.com:8080
+2025-10-07 16:35:38 - __main__ - INFO - Gerrit client initialized
+2025-10-07 16:35:38 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 16:35:38 - __main__ - INFO - Gemini client initialized
+2025-10-07 16:35:40 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 16:35:40 - __main__ - INFO - Review evaluator initialized
+2025-10-07 16:35:40 - __main__ - INFO - Background processor started in thread Thread-3 (run_background_processor)
+2025-10-07 16:35:40 - __main__ - INFO - Server starting on 0.0.0.0:5000
+2025-10-07 16:35:40 - __main__ - INFO - Debug mode: False
+2025-10-07 16:35:40 - __main__ - INFO - Gerrit host: your-gerrit-server.com:8080
+2025-10-07 16:35:40 - __main__ - INFO - Gemini model: gemini-2.5-flash
+2025-10-07 16:35:40 - __main__ - INFO - Auto-post reviews: True
+2025-10-07 16:35:40 - __main__ - INFO - Available endpoints:
+2025-10-07 16:35:40 - __main__ - INFO -   GET  /health       - Health check
+2025-10-07 16:35:40 - __main__ - INFO - Background review processor started
+2025-10-07 16:35:40 - __main__ - INFO -   GET  /status       - System status
+2025-10-07 16:35:40 - __main__ - INFO -   GET  /config       - Configuration
+2025-10-07 16:35:40 - __main__ - INFO -   POST /webhook      - Gerrit webhook
+2025-10-07 16:35:40 - __main__ - INFO -   POST /manual-review - Manual review trigger
+2025-10-07 17:04:50 - __main__ - INFO - Received signal 2, shutting down...
+2025-10-07 18:08:55 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:09:24 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:09:56 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:09:56 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:09:56 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:09:56 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:09:58 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:09:58 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:09:58 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:09:58 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:12:33 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:12:33 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:12:33 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:12:33 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:12:34 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:12:34 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:12:34 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:12:34 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:13:05 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:13:05 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:13:05 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:13:05 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:13:07 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:13:07 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:13:07 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:13:07 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:14:40 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:14:40 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:14:40 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:14:40 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:15:13 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:15:13 - __main__ - INFO - Starting AI Code Review API on http://127.0.0.1:3001
+2025-10-07 18:15:15 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:15:15 - __main__ - INFO - Starting AI Code Review API on http://127.0.0.1:3001
+2025-10-07 18:15:52 - __main__ - INFO - Analyzing code of length 387 characters
+2025-10-07 18:15:52 - __main__ - INFO - Starting AI analysis...
+2025-10-07 18:15:52 - __main__ - ERROR - Error analyzing code: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+2025-10-07 18:15:52 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\Parth\Desktop\code-review\react_app.py", line 219, in analyze_code
+    analysis_result = review_analyzer.analyze_code_comprehensive(code, context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+
+2025-10-07 18:17:58 - __main__ - INFO - Analyzing code of length 387 characters
+2025-10-07 18:17:58 - __main__ - INFO - Starting AI analysis...
+2025-10-07 18:17:58 - __main__ - ERROR - Error analyzing code: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+2025-10-07 18:17:58 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\Parth\Desktop\code-review\react_app.py", line 219, in analyze_code
+    analysis_result = review_analyzer.analyze_code_comprehensive(code, context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+
+2025-10-07 18:18:17 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:18:17 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:18:17 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:18:17 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:18:24 - __main__ - INFO - Analyzing code of length 387 characters
+2025-10-07 18:18:24 - __main__ - INFO - Starting AI analysis...
+2025-10-07 18:18:24 - __main__ - ERROR - Error analyzing code: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+2025-10-07 18:18:24 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\Parth\Desktop\code-review\react_app.py", line 219, in analyze_code
+    analysis_result = review_analyzer.analyze_code_comprehensive(code, context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+
+2025-10-07 18:18:59 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:18:59 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:18:59 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:18:59 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:19:01 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:19:01 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:19:01 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:19:01 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:19:11 - __main__ - INFO - Analyzing code of length 387 characters
+2025-10-07 18:19:11 - __main__ - INFO - Starting AI analysis...
+2025-10-07 18:19:11 - __main__ - ERROR - Error analyzing code: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+2025-10-07 18:19:11 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\Parth\Desktop\code-review\react_app.py", line 219, in analyze_code
+    analysis_result = review_analyzer.analyze_code_comprehensive(code, context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ReviewAnalyzer' object has no attribute 'analyze_code_comprehensive'
+
+2025-10-07 18:19:58 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:19:58 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:19:58 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:19:58 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
+2025-10-07 18:20:25 - llm_client - INFO - Initialized Gemini client with model gemini-2.5-flash
+2025-10-07 18:20:25 - gerrit_client - INFO - Initialized Gerrit client for http://localhost:8081
+2025-10-07 18:20:25 - review_evaluator - INFO - Review evaluator initialized
+2025-10-07 18:20:25 - __main__ - INFO - Starting AI Code Review Assistant on http://127.0.0.1:3001
